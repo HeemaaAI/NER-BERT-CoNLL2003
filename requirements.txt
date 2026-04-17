@@ -1,0 +1,7 @@
+transformers==4.36.2
+datasets==2.14.6
+torch
+seqeval
+numpy
+scikit-learn
+pandas
